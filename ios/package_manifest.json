@@ -1,0 +1,27 @@
+{
+  "schema_version": "appfactory.ios-package-manifest.v1",
+  "product_name": "校讯接力",
+  "bundle_identifier": "com.appfactory.schoolrelay",
+  "share_extension_bundle_identifier": "com.appfactory.schoolrelay.share",
+  "swift_language_version": "5.0",
+  "minimum_ios_version": "14.0",
+  "project": "SchoolRelay.xcodeproj",
+  "scheme": "SchoolRelay",
+  "features": [
+    "local_vision_ocr",
+    "share_extension_import",
+    "manual_action_card",
+    "consent_gated_kimi_proposals",
+    "source_traceability",
+    "revision_arbitration",
+    "caregiver_handoff",
+    "local_json_persistence",
+    "confirmed_eventkit_write"
+  ],
+  "privacy": {
+    "images_uploaded": false,
+    "cloud_text_requires_per_use_consent": true,
+    "tracking": false,
+    "account_or_school_connection": false
+  }
+}
