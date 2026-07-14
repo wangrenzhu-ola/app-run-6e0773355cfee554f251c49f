@@ -39,6 +39,13 @@ struct ActionDetailView: View {
             }
         }
         .navigationTitle("行动详情")
+        .toolbar {
+            ToolbarItem(placement: .navigationBarTrailing) {
+                if let card {
+                    NavigationLink("编辑", destination: ProposalEditorView(card: card))
+                }
+            }
+        }
         .alert(isPresented: $showReminderConfirmation) {
             Alert(
                 title: Text("写入提醒事项？"),
@@ -165,10 +172,53 @@ private struct SourceTrailSection: View {
                 }
             }
             if let revisionOf = card.revisionOf {
-                Text("修订自：\(revisionOf.uuidString.prefix(8))")
+                RevisionOriginView(cardID: revisionOf)
+            }
+        }
+    }
+}
+
+private struct RevisionOriginView: View {
+    @EnvironmentObject private var store: AppStore
+    let cardID: UUID
+
+    private var originalCard: ActionCard? {
+        store.snapshot.cards.first(where: { $0.id == cardID })
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("上一版本")
+                .font(.caption.weight(.semibold))
+                .foregroundColor(.secondary)
+            if let originalCard {
+                Text(originalCard.title)
+                    .font(.footnote.weight(.semibold))
+                Text("状态：\(statusName(originalCard.status))")
+                    .font(.caption)
+                    .foregroundColor(.secondary)
+                ForEach(originalCard.sourceIDs, id: \.self) { sourceID in
+                    if let source = store.source(for: sourceID) {
+                        Text(source.editableText)
+                            .font(.caption)
+                            .foregroundColor(.secondary)
+                    }
+                }
+            } else {
+                Text("修订自：\(cardID.uuidString.prefix(8))")
                     .font(.caption)
                     .foregroundColor(.secondary)
             }
+        }
+    }
+
+    private func statusName(_ status: CardStatus) -> String {
+        switch status {
+        case .proposed: return "待确认"
+        case .confirmed: return "当前有效"
+        case .completed: return "已完成"
+        case .superseded: return "已被修订"
+        case .cancelled: return "已取消"
         }
     }
 }

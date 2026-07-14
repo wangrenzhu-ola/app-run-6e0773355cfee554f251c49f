@@ -36,8 +36,16 @@ struct ImportNoticeView: View {
                     onSaveText: saveTextSource
                 )
 
+                if !store.snapshot.sources.isEmpty {
+                    ImportedSourcePicker(
+                        sources: store.snapshot.sources,
+                        selectedSourceID: $selectedSourceID
+                    )
+                }
+
                 if let source = selectedSource {
                     SourceReviewSection(source: source, onUpdate: updateSource)
+                        .id(source.id)
                     ProposalComposerSection(
                         childName: $childName,
                         title: $title,
@@ -91,10 +99,15 @@ struct ImportNoticeView: View {
             isRecognizing = false
             switch result {
             case .success(let texts):
+                var firstImportedSourceID: UUID?
                 for text in texts {
                     if let source = store.addSource(text: text) {
-                        selectedSourceID = source.id
+                        firstImportedSourceID = firstImportedSourceID ?? source.id
                     }
+                }
+                selectedSourceID = firstImportedSourceID
+                if texts.count > 1 {
+                    store.lastMessage = "已保留 \(texts.count) 张截图的独立来源。请逐条选择来源并建立行动提议。"
                 }
             case .failure(let error):
                 localError = error.localizedDescription

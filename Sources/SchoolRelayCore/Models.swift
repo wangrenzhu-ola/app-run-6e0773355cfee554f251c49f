@@ -129,7 +129,7 @@ public struct RelaySnapshot: Codable {
     public init(
         sources: [NoticeSource] = [],
         cards: [ActionCard] = [],
-        caregivers: [String] = ["我", "另一位照护者"],
+        caregivers: [String] = ["我"],
         selectedChild: String = ""
     ) {
         self.sources = sources
@@ -138,4 +138,3 @@ public struct RelaySnapshot: Codable {
         self.selectedChild = selectedChild
     }
 }
-

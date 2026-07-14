@@ -54,6 +54,43 @@ struct SourceInputSection: View {
     }
 }
 
+struct ImportedSourcePicker: View {
+    let sources: [NoticeSource]
+    @Binding var selectedSourceID: UUID?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Label("已导入来源", systemImage: "square.stack.3d.up")
+                .font(.headline)
+            Text("多张截图会分别保留。选择一条核对并建卡，提议会绑定对应来源片段。")
+                .font(.caption)
+                .foregroundColor(.secondary)
+            ForEach(Array(sources.enumerated()), id: \.element.id) { index, source in
+                Button(action: { selectedSourceID = source.id }) {
+                    HStack(alignment: .top, spacing: 10) {
+                        Image(systemName: selectedSourceID == source.id ? "checkmark.circle.fill" : "circle")
+                            .foregroundColor(selectedSourceID == source.id ? RelayTheme.accent : .secondary)
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("来源 \(index + 1)")
+                                .font(.subheadline.weight(.semibold))
+                            Text(source.editableText)
+                                .font(.caption)
+                                .foregroundColor(.secondary)
+                                .lineLimit(2)
+                                .multilineTextAlignment(.leading)
+                        }
+                        Spacer()
+                    }
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(PlainButtonStyle())
+                .accessibilityLabel("选择来源 \(index + 1)")
+            }
+        }
+        .relayCard()
+    }
+}
+
 struct SourceReviewSection: View {
     let source: NoticeSource
     let onUpdate: (String) -> Void
@@ -104,4 +141,3 @@ struct InlineNotice: View {
             .clipShape(RoundedRectangle(cornerRadius: 12))
     }
 }
-

@@ -9,6 +9,10 @@ struct ProposalEditorView: View {
     @State private var itemText: String
     @State private var showDiscardAlert = false
 
+    private var isProposal: Bool {
+        draft.status == .proposed
+    }
+
     init(card: ActionCard) {
         _draft = State(initialValue: card)
         _hasDueDate = State(initialValue: card.dueDate != nil)
@@ -61,23 +65,20 @@ struct ProposalEditorView: View {
                 }
             }
 
-            Section(footer: Text("确认只会保存到校讯接力。写入系统日历或提醒需要在行动卡中再次确认。")) {
-                Button("保存修改") {
-                    saveDraft()
+            Section(footer: Text(footerText)) {
+                Button(isProposal ? "保存修改" : "保存行动修改", action: save)
+                    .disabled(draft.title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                if isProposal {
+                    Button("确认并加入接力清单", action: confirm)
+                        .disabled(draft.title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                    Button("删除这条提议") {
+                        showDiscardAlert = true
+                    }
+                    .foregroundColor(.red)
                 }
-                Button("确认并加入接力清单") {
-                    saveDraft()
-                    store.confirm(draft)
-                    presentationMode.wrappedValue.dismiss()
-                }
-                .disabled(draft.title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                Button("删除这条提议") {
-                    showDiscardAlert = true
-                }
-                .foregroundColor(.red)
             }
         }
-        .navigationTitle("核对提议")
+        .navigationTitle(isProposal ? "核对提议" : "编辑行动")
         .alert(isPresented: $showDiscardAlert) {
             Alert(
                 title: Text("删除提议？"),
@@ -89,6 +90,26 @@ struct ProposalEditorView: View {
                 secondaryButton: .cancel()
             )
         }
+    }
+
+    private var footerText: String {
+        if isProposal {
+            return "确认只会保存到校讯接力。写入系统日历或提醒需要在行动卡中再次确认。"
+        }
+        return "修改会保存到本地行动卡，并保留原有来源、修订关系与系统写入结果。"
+    }
+
+    private func save() {
+        saveDraft()
+        guard !isProposal else { return }
+        store.lastMessage = "行动内容已更新，来源与修订轨迹保持不变。"
+        presentationMode.wrappedValue.dismiss()
+    }
+
+    private func confirm() {
+        saveDraft()
+        store.confirm(draft)
+        presentationMode.wrappedValue.dismiss()
     }
 
     private func saveDraft() {

@@ -13,6 +13,10 @@ grep -q 'group.com.appfactory.schoolrelay' ShareExtension/ShareViewController.sw
 grep -q 'RevisionComparisonView' App/Views/ActionListView.swift
 grep -q 'deleteAllLocalData' App/Views/SettingsView.swift
 grep -q 'cards: \[ActionCard\] = \[\]' Sources/SchoolRelayCore/Models.swift
+grep -q 'caregivers: \[String\] = \["我"\]' Sources/SchoolRelayCore/Models.swift
+grep -q 'ImportedSourcePicker' App/Views/ImportNoticeView.swift
+grep -q 'NavigationLink("编辑"' App/Views/ActionDetailView.swift
+grep -q 'RevisionOriginView' App/Views/ActionDetailView.swift
 
 if grep -REn 'sk-kimi-|ghp_[A-Za-z0-9]|MOONSHOT_API_KEY|KIMI_API_KEY' App ShareExtension Sources; then
   echo "secret pattern found in product source"
@@ -30,4 +34,7 @@ echo "confirmed_eventkit_gate=present"
 echo "share_extension=present"
 echo "revision_arbitration=present"
 echo "empty_state_has_no_seed_data=true"
+echo "multi_source_selection=present"
+echo "confirmed_card_reediting=present"
+echo "revision_lineage=present"
 echo "embedded_secret_patterns=absent"

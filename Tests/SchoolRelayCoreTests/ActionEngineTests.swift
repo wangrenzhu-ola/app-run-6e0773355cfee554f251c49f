@@ -20,6 +20,31 @@ final class ActionEngineTests: XCTestCase {
         XCTAssertEqual(card.status, .proposed)
     }
 
+    func testTwoScreenshotSourcesCreateIndependentEditableProposals() {
+        let first = NoticeSource(originalText: "周五交表")
+        let second = NoticeSource(originalText: "周五带彩笔")
+        let editedDeadline = Date(timeIntervalSince1970: 1_800_086_400)
+
+        let firstCard = engine.manualProposal(
+            source: first,
+            childName: "孩子",
+            assignee: "我",
+            title: "提交登记表",
+            dueDate: editedDeadline
+        )
+        let secondCard = engine.manualProposal(
+            source: second,
+            childName: "孩子",
+            assignee: "我",
+            title: "准备彩笔"
+        )
+
+        XCTAssertEqual(firstCard.sourceIDs, [first.id])
+        XCTAssertEqual(secondCard.sourceIDs, [second.id])
+        XCTAssertEqual(firstCard.dueDate, editedDeadline)
+        XCTAssertNotEqual(firstCard.sourceIDs, secondCard.sourceIDs)
+    }
+
     func testDateChangeCreatesRevisionCandidateWithoutOverwritingOldCard() {
         let old = ActionCard(
             childName: "小禾",
@@ -137,5 +162,9 @@ final class ActionEngineTests: XCTestCase {
         XCTAssertEqual(decoded.cards.first?.sourceIDs, [source.id])
         XCTAssertNotNil(decoded.cards.first?.revisionOf)
         XCTAssertEqual(decoded.cards.first?.systemWriteState, .reminderWritten)
+    }
+
+    func testFreshSnapshotDoesNotInventAnotherCaregiver() {
+        XCTAssertEqual(RelaySnapshot().caregivers, ["我"])
     }
 }
