@@ -1,0 +1,90 @@
+name: SchoolRelay
+options:
+  deploymentTarget:
+    iOS: "14.0"
+  xcodeVersion: "26.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "14.0"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+targets:
+  SchoolRelay:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: App
+        excludes:
+          - Resources
+      - path: Sources/SchoolRelayCore
+    resources:
+      - path: App/Resources
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: 校讯接力
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        NSCalendarsUsageDescription: 仅在您确认后，将行动卡写入所选日历。
+        NSCalendarsWriteOnlyAccessUsageDescription: 仅在您确认后，将行动卡写入所选日历。
+        NSRemindersUsageDescription: 仅在您确认后，将行动卡写入提醒事项。
+        NSRemindersFullAccessUsageDescription: 仅在您确认后，将行动卡写入提醒事项。
+        CFBundleURLTypes:
+          - CFBundleURLName: com.appfactory.schoolrelay
+            CFBundleURLSchemes:
+              - schoolrelay
+    entitlements:
+      path: App/SchoolRelay.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.appfactory.schoolrelay
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appfactory.schoolrelay
+        PRODUCT_NAME: 校讯接力
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+    dependencies:
+      - target: SchoolRelayShare
+        embed: true
+  SchoolRelayShare:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: ShareExtension
+    info:
+      path: ShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: 接力到校讯
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).ShareViewController"
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsText: true
+              NSExtensionActivationSupportsImageWithMaxCount: 8
+    entitlements:
+      path: ShareExtension/SchoolRelayShare.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.appfactory.schoolrelay
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appfactory.schoolrelay.share
+        PRODUCT_NAME: 接力到校讯
+        APPLICATION_EXTENSION_API_ONLY: YES
+schemes:
+  SchoolRelay:
+    build:
+      targets:
+        SchoolRelay: all
+        SchoolRelayShare: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+

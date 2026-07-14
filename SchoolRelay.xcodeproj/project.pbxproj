@@ -1,0 +1,522 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		089CA83E4E4CFE58152FE9A7 /* ImportNoticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC666A181C110FFDA6762F5E /* ImportNoticeView.swift */; };
+		1D068F7FED94B2361023B83F /* KimiActionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 735D4DC543DC097953970708 /* KimiActionService.swift */; };
+		20130289731AD2DA3B2C4CCA /* EventKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4251A1F7000F2CFBEAA8BEA8 /* EventKitService.swift */; };
+		3C2A528C6586D35D0AE6C9BC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074C758D1D0A4367F49EF9DB /* SettingsView.swift */; };
+		598F685265C53E1DCEA20FCC /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D1AA6677B39E2E618FBAC9 /* Models.swift */; };
+		615E7B8ECD01E4272B3799D4 /* ActionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90BBD22359E8B7B1A108AA99 /* ActionEngine.swift */; };
+		651A4953353E0143EBEF7AF0 /* RevisionComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06700F76E2458D6137CB19FD /* RevisionComparisonView.swift */; };
+		8A6E0786FD30AB942FFCC153 /* ActionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9F6B3DFBA6A18D67B0DE56B /* ActionListView.swift */; };
+		8EEC3924E29011B5420695E2 /* ImportSourceComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18ABC8618EC13C3E14BBF588 /* ImportSourceComponents.swift */; };
+		9339D95615745E4DB512ACFD /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF82FAEAFB51FCEF0D65E47A /* KeychainStore.swift */; };
+		96109698EE5852C3470F3AB1 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC01D620F0DC4634A2C98687 /* ShareViewController.swift */; };
+		997A56970DAB57A92F72ED03 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10D63D1FDD384565D5F55C2 /* AppStore.swift */; };
+		B6BB7F49398832D73B2D534F /* ProposalEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA12E4D2B19E790D9535BDE3 /* ProposalEditorView.swift */; };
+		C53252B0D9360A97CFA56246 /* VisionOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A41FCBCF738CCEE9C732F7 /* VisionOCRService.swift */; };
+		CC3412203ADF80B0FBA78C6B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C683A72969A54934F3847841 /* Theme.swift */; };
+		D9CD5B9F3DB4EBBE95A819B0 /* PhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905273B86496C3230A68987F /* PhotoPicker.swift */; };
+		E42853B191D5352B1A3EF0E9 /* ProposalComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C02D7335A77A153D1D8614 /* ProposalComponents.swift */; };
+		EB079205CD02E7EA63BC40FE /* SchoolRelayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A24F480003F45F4176059D7 /* SchoolRelayApp.swift */; };
+		F3F1D5AC4C5E89A9AF9E7BC1 /* SchoolRelayShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BD84E45354287E3DA3A6D2C0 /* SchoolRelayShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FE1A2BAF074C1C8A7A51EA2B /* ActionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0CA331A5F00207A3B9E7CF /* ActionDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AFAFF099F7ED9AB57BF13A94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4F182855DFBC245C19E52013 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A5E3651D70E255BD0BBF90B;
+			remoteInfo = SchoolRelayShare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9DDC5A99E4DF9AF2C384DE4D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F3F1D5AC4C5E89A9AF9E7BC1 /* SchoolRelayShare.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06700F76E2458D6137CB19FD /* RevisionComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RevisionComparisonView.swift; sourceTree = "<group>"; };
+		074C758D1D0A4367F49EF9DB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		18ABC8618EC13C3E14BBF588 /* ImportSourceComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportSourceComponents.swift; sourceTree = "<group>"; };
+		1F5CBBF14BC9AB92F50A4C53 /* SchoolRelay.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SchoolRelay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4251A1F7000F2CFBEAA8BEA8 /* EventKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitService.swift; sourceTree = "<group>"; };
+		44DABB941FF94722572C8409 /* SchoolRelay.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SchoolRelay.entitlements; sourceTree = "<group>"; };
+		735D4DC543DC097953970708 /* KimiActionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiActionService.swift; sourceTree = "<group>"; };
+		905273B86496C3230A68987F /* PhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPicker.swift; sourceTree = "<group>"; };
+		90BBD22359E8B7B1A108AA99 /* ActionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionEngine.swift; sourceTree = "<group>"; };
+		9429235BFB5BC0F289465993 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9A24F480003F45F4176059D7 /* SchoolRelayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchoolRelayApp.swift; sourceTree = "<group>"; };
+		A10D63D1FDD384565D5F55C2 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		A6D1AA6677B39E2E618FBAC9 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A7A41FCBCF738CCEE9C732F7 /* VisionOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionOCRService.swift; sourceTree = "<group>"; };
+		AC01D620F0DC4634A2C98687 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		B7C02D7335A77A153D1D8614 /* ProposalComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProposalComponents.swift; sourceTree = "<group>"; };
+		BD84E45354287E3DA3A6D2C0 /* SchoolRelayShare.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SchoolRelayShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF82FAEAFB51FCEF0D65E47A /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		C683A72969A54934F3847841 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C9F6B3DFBA6A18D67B0DE56B /* ActionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionListView.swift; sourceTree = "<group>"; };
+		D1A9F7136281BF25DF858BB7 /* SchoolRelayShare.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SchoolRelayShare.entitlements; sourceTree = "<group>"; };
+		DC666A181C110FFDA6762F5E /* ImportNoticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportNoticeView.swift; sourceTree = "<group>"; };
+		DEBF2CAFBB9983670A31D75A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EA12E4D2B19E790D9535BDE3 /* ProposalEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProposalEditorView.swift; sourceTree = "<group>"; };
+		FE0CA331A5F00207A3B9E7CF /* ActionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4A680834FB63E3722B933F74 /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				9429235BFB5BC0F289465993 /* Info.plist */,
+				D1A9F7136281BF25DF858BB7 /* SchoolRelayShare.entitlements */,
+				AC01D620F0DC4634A2C98687 /* ShareViewController.swift */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		7396F368D339884CF6D25B28 /* SchoolRelayCore */ = {
+			isa = PBXGroup;
+			children = (
+				90BBD22359E8B7B1A108AA99 /* ActionEngine.swift */,
+				A6D1AA6677B39E2E618FBAC9 /* Models.swift */,
+			);
+			name = SchoolRelayCore;
+			path = Sources/SchoolRelayCore;
+			sourceTree = "<group>";
+		};
+		849AF3808B4AA60A237BCD3E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4251A1F7000F2CFBEAA8BEA8 /* EventKitService.swift */,
+				BF82FAEAFB51FCEF0D65E47A /* KeychainStore.swift */,
+				735D4DC543DC097953970708 /* KimiActionService.swift */,
+				A7A41FCBCF738CCEE9C732F7 /* VisionOCRService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A597E961E480139105DFAF0F = {
+			isa = PBXGroup;
+			children = (
+				B0F666A1EF3F66359E7F3118 /* App */,
+				7396F368D339884CF6D25B28 /* SchoolRelayCore */,
+				4A680834FB63E3722B933F74 /* ShareExtension */,
+				B6E0863CAB36B1D7289980FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B0F666A1EF3F66359E7F3118 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A10D63D1FDD384565D5F55C2 /* AppStore.swift */,
+				DEBF2CAFBB9983670A31D75A /* Info.plist */,
+				44DABB941FF94722572C8409 /* SchoolRelay.entitlements */,
+				9A24F480003F45F4176059D7 /* SchoolRelayApp.swift */,
+				C683A72969A54934F3847841 /* Theme.swift */,
+				849AF3808B4AA60A237BCD3E /* Services */,
+				CAEDEB745370095A7E8D101D /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B6E0863CAB36B1D7289980FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1F5CBBF14BC9AB92F50A4C53 /* SchoolRelay.app */,
+				BD84E45354287E3DA3A6D2C0 /* SchoolRelayShare.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CAEDEB745370095A7E8D101D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FE0CA331A5F00207A3B9E7CF /* ActionDetailView.swift */,
+				C9F6B3DFBA6A18D67B0DE56B /* ActionListView.swift */,
+				DC666A181C110FFDA6762F5E /* ImportNoticeView.swift */,
+				18ABC8618EC13C3E14BBF588 /* ImportSourceComponents.swift */,
+				905273B86496C3230A68987F /* PhotoPicker.swift */,
+				B7C02D7335A77A153D1D8614 /* ProposalComponents.swift */,
+				EA12E4D2B19E790D9535BDE3 /* ProposalEditorView.swift */,
+				06700F76E2458D6137CB19FD /* RevisionComparisonView.swift */,
+				074C758D1D0A4367F49EF9DB /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A5E3651D70E255BD0BBF90B /* SchoolRelayShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 993E7F1DA29DD5459B1CCDF8 /* Build configuration list for PBXNativeTarget "SchoolRelayShare" */;
+			buildPhases = (
+				88D1BA129F23122D63810CA7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SchoolRelayShare;
+			packageProductDependencies = (
+			);
+			productName = SchoolRelayShare;
+			productReference = BD84E45354287E3DA3A6D2C0 /* SchoolRelayShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		1088FA4B44B6E31C8AF9AB3B /* SchoolRelay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03C43D2B4CF96D8F6932AC77 /* Build configuration list for PBXNativeTarget "SchoolRelay" */;
+			buildPhases = (
+				52F15901D13C5725986E176D /* Sources */,
+				9DDC5A99E4DF9AF2C384DE4D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6228B9A9C48F723CF790BBD3 /* PBXTargetDependency */,
+			);
+			name = SchoolRelay;
+			packageProductDependencies = (
+			);
+			productName = SchoolRelay;
+			productReference = 1F5CBBF14BC9AB92F50A4C53 /* SchoolRelay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F182855DFBC245C19E52013 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					0A5E3651D70E255BD0BBF90B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					1088FA4B44B6E31C8AF9AB3B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 06153059AB99F5A4316AA4A5 /* Build configuration list for PBXProject "SchoolRelay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A597E961E480139105DFAF0F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B6E0863CAB36B1D7289980FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1088FA4B44B6E31C8AF9AB3B /* SchoolRelay */,
+				0A5E3651D70E255BD0BBF90B /* SchoolRelayShare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		52F15901D13C5725986E176D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE1A2BAF074C1C8A7A51EA2B /* ActionDetailView.swift in Sources */,
+				615E7B8ECD01E4272B3799D4 /* ActionEngine.swift in Sources */,
+				8A6E0786FD30AB942FFCC153 /* ActionListView.swift in Sources */,
+				997A56970DAB57A92F72ED03 /* AppStore.swift in Sources */,
+				20130289731AD2DA3B2C4CCA /* EventKitService.swift in Sources */,
+				089CA83E4E4CFE58152FE9A7 /* ImportNoticeView.swift in Sources */,
+				8EEC3924E29011B5420695E2 /* ImportSourceComponents.swift in Sources */,
+				9339D95615745E4DB512ACFD /* KeychainStore.swift in Sources */,
+				1D068F7FED94B2361023B83F /* KimiActionService.swift in Sources */,
+				598F685265C53E1DCEA20FCC /* Models.swift in Sources */,
+				D9CD5B9F3DB4EBBE95A819B0 /* PhotoPicker.swift in Sources */,
+				E42853B191D5352B1A3EF0E9 /* ProposalComponents.swift in Sources */,
+				B6BB7F49398832D73B2D534F /* ProposalEditorView.swift in Sources */,
+				651A4953353E0143EBEF7AF0 /* RevisionComparisonView.swift in Sources */,
+				EB079205CD02E7EA63BC40FE /* SchoolRelayApp.swift in Sources */,
+				3C2A528C6586D35D0AE6C9BC /* SettingsView.swift in Sources */,
+				CC3412203ADF80B0FBA78C6B /* Theme.swift in Sources */,
+				C53252B0D9360A97CFA56246 /* VisionOCRService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88D1BA129F23122D63810CA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96109698EE5852C3470F3AB1 /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6228B9A9C48F723CF790BBD3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A5E3651D70E255BD0BBF90B /* SchoolRelayShare */;
+			targetProxy = AFAFF099F7ED9AB57BF13A94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		106CB2990C1A157CA031264F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/SchoolRelayShare.entitlements;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appfactory.schoolrelay.share;
+				PRODUCT_NAME = "接力到校讯";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		805726FD5292717E7DF201FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/SchoolRelayShare.entitlements;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appfactory.schoolrelay.share;
+				PRODUCT_NAME = "接力到校讯";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9CD004F759EA4F6F94D09EF1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9EBA19F6D9EC8145ED1AD40B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/SchoolRelay.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appfactory.schoolrelay;
+				PRODUCT_NAME = "校讯接力";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AEDE4651AAB95F0113DFF102 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EE385CF1D223E3DD4512C41C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/SchoolRelay.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appfactory.schoolrelay;
+				PRODUCT_NAME = "校讯接力";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03C43D2B4CF96D8F6932AC77 /* Build configuration list for PBXNativeTarget "SchoolRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9EBA19F6D9EC8145ED1AD40B /* Debug */,
+				EE385CF1D223E3DD4512C41C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		06153059AB99F5A4316AA4A5 /* Build configuration list for PBXProject "SchoolRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEDE4651AAB95F0113DFF102 /* Debug */,
+				9CD004F759EA4F6F94D09EF1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		993E7F1DA29DD5459B1CCDF8 /* Build configuration list for PBXNativeTarget "SchoolRelayShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				805726FD5292717E7DF201FD /* Debug */,
+				106CB2990C1A157CA031264F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4F182855DFBC245C19E52013 /* Project object */;
+}
